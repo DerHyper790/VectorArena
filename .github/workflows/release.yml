@@ -41,7 +41,7 @@ jobs:
       - name: Build
         shell: pwsh
         env:
-          GAME_URL: ${{ vars.GAME_URL }}
+          GAME_URL: ${{ vars.GAME_URL || 'https://vectorarena-ia1f.onrender.com' }}
         run: .\build_windows.ps1 -Repository "${{ github.repository }}" -GameUrl "$env:GAME_URL"
       - name: Publish release
         env:
