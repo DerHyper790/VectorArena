@@ -1,0 +1,5 @@
+{
+  "ammo_light": {"name":"Leichte Munition","pack":36,"color":"#b9dbe5"},
+  "ammo_medium": {"name":"Mittlere Munition","pack":30,"color":"#e6bd67"},
+  "ammo_heavy": {"name":"Schwere Munition","pack":12,"color":"#d99b83"}
+}

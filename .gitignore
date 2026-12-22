@@ -1,0 +1,23 @@
+__pycache__/
+*.sqlite3
+*.sqlite3-*
+*.log
+
+
+# Generated builds and private data
+build/
+dist/
+build-config/
+*.spec
+*.sqlite3
+*.sqlite3-*
+__pycache__/
+firebase-service.json
+.env
+
+# Credentials and private configuration
+.env*
+*.pem
+*.key
+*credentials*.json
+*service-account*.json

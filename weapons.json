@@ -1,0 +1,8 @@
+{
+  "pulse": {"name":"Impuls","rarity":"Common","image":"pulse.svg","ammo":"ammo_light","mag":18,"reload":2,"range":340,"interval":0.36,"damage":24,"spread":[0],"weight":12},
+  "prism": {"name":"Prisma","rarity":"Uncommon","image":"prism.svg","ammo":"ammo_light","mag":15,"reload":2.2,"range":280,"interval":0.65,"damage":16,"spread":[-0.075,0,0.075],"weight":9},
+  "wave": {"name":"Welle","rarity":"Epic","image":"wave.svg","ammo":"ammo_heavy","mag":6,"reload":2.8,"range":230,"interval":0.85,"damage":30,"spread":[-0.12,0,0.12],"weight":5},
+  "scar": {"name":"Goldene SCAR","rarity":"Legendary","image":"scar.svg","ammo":"ammo_medium","mag":24,"reload":2.4,"range":360,"interval":0.3,"damage":25,"spread":[0],"weight":2,"min_spawn":1},
+  "pump": {"name":"Pumpgun","rarity":"Common","image":"pump.svg","ammo":"ammo_heavy","mag":5,"reload":2.6,"range":220,"interval":0.95,"damage":27,"spread":[-0.16,-0.08,0,0.08,0.16],"weight":10,"min_spawn":3},
+  "burst": {"name":"Burst","rarity":"Rare","image":"burst.svg","ammo":"ammo_medium","mag":18,"reload":2.1,"range":300,"interval":0.55,"damage":19,"spread":[-0.035,0,0.035],"weight":7}
+}

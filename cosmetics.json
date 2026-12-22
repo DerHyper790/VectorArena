@@ -1,0 +1,101 @@
+[
+  {
+    "id": "default",
+    "name": "Field Scout",
+    "slot": "Operator",
+    "rarity": "Common",
+    "price": 0,
+    "color": "#a6b3c9",
+    "image": "skin_default.svg"
+  },
+  {
+    "id": "ion",
+    "name": "Ion Runner",
+    "slot": "Operator",
+    "rarity": "Rare",
+    "price": 500,
+    "color": "#38bdf8",
+    "image": "skin_ion.svg"
+  },
+  {
+    "id": "ember",
+    "name": "Ember Core",
+    "slot": "Operator",
+    "rarity": "Epic",
+    "price": 850,
+    "color": "#f97316",
+    "image": "skin_ember.svg"
+  },
+  {
+    "id": "nova",
+    "name": "Nova Prime",
+    "slot": "Operator",
+    "rarity": "Legendary",
+    "price": 1300,
+    "color": "#facc15",
+    "image": "skin_nova.svg"
+  },
+  {
+    "id": "void",
+    "name": "Void Signal",
+    "slot": "Operator",
+    "rarity": "Mythic",
+    "price": 1800,
+    "color": "#e879f9",
+    "image": "skin_void.svg"
+  },
+  {
+    "id": "grid",
+    "name": "Grid Banner",
+    "slot": "Banner",
+    "rarity": "Rare",
+    "price": 350,
+    "color": "#22d3ee",
+    "image": "cosmetic_grid.svg"
+  },
+  {
+    "id": "sunset",
+    "name": "Sunset Banner",
+    "slot": "Banner",
+    "rarity": "Epic",
+    "price": 600,
+    "color": "#fb7185",
+    "image": "cosmetic_sunset.svg"
+  },
+  {
+    "id": "orbit",
+    "name": "Orbit Charm",
+    "slot": "Charm",
+    "rarity": "Legendary",
+    "price": 700,
+    "color": "#fbbf24",
+    "image": "cosmetic_orbit.svg"
+  },
+  {
+    "id": "signal",
+    "name": "Signal Spray",
+    "slot": "Spray",
+    "rarity": "Mythic",
+    "price": 900,
+    "color": "#c084fc",
+    "image": "cosmetic_signal.svg"
+  },
+  {
+    "id": "wave",
+    "name": "Wave Emote",
+    "slot": "Emote",
+    "rarity": "Common",
+    "price": 250,
+    "color": "#34d399",
+    "image": "cosmetic_wave.svg"
+  },
+  {
+    "id": "carbon",
+    "name": "Carbon Finish",
+    "slot": "WeaponSkin",
+    "rarity": "Rare",
+    "price": 550,
+    "color": "#64748b",
+    "image": "cosmetic_carbon.svg"
+  }
+]
